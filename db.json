@@ -1,0 +1,48 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Why Clean Typography Makes Technical Writing Effortless to Read",
+      "author": "Aarav Mehta",
+      "category": "Design",
+      "content": "Good writing deserves a quiet room to be read in. When we open an article online, our eyes immediately negotiate a contract with the page: how wide are the lines, how generous is the spacing, and does the contrast invite us to stay or push us away?\n\nOver the past decade, web design has swung between dense dashboards and overly minimal canvases. Yet the publications people return to every morning share a remarkably steady formula. They keep line lengths between sixty and seventy-five characters, pair a crisp sans-serif interface with legible prose, and resist the urge to decorate every paragraph.\n\nWhite space is not empty space. It acts as breathing room between ideas, giving readers a natural pause before moving to the next concept. When paired with a restrained accent color—like a calm editorial blue for links, active states, and section markers—the page feels structured without ever feeling loud.\n\nNext time you ship a content-heavy interface, try stripping away two borders and increasing vertical rhythm by four pixels. You will often find that the content itself suddenly feels sharper, calmer, and far more trustworthy.",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "",
+      "createdAt": "2026-12-12T09:15:00.000Z",
+      "updatedAt": "2026-12-12T09:15:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Understanding REST APIs and Axios Interceptors in React Apps",
+      "author": "Priya Nair",
+      "category": "Engineering",
+      "content": "Every interactive frontend eventually relies on predictable communication with a backend service. Whether you are fetching a list of articles, creating a new entry, or updating an existing record, keeping your API layer separated from your UI components pays off almost immediately.\n\nAxios makes this separation straightforward. Instead of repeating base URLs and headers inside every component, you can create a single configured instance in a dedicated service module. From there, each CRUD operation becomes a small, readable function that returns clean data or throws a meaningful error.\n\nEqually important is how your interface responds while network requests are in flight. Users should always see a clear loading indicator when data is being fetched, an actionable error message if the server cannot be reached, and a thoughtful empty state when a collection contains no items yet.\n\nCombining clean service modules with honest UI feedback turns fragile prototypes into resilient applications that feel dependable even on slow or unreliable connections.",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "createdAt": "2026-12-14T14:40:00.000Z",
+      "updatedAt": "2026-12-14T14:40:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Morning Walks and the Art of Slow Problem Solving",
+      "author": "Rohan Kulkarni",
+      "category": "Culture",
+      "content": "Most bugs are not solved at the keyboard. They are solved twenty minutes later while making tea, walking around the block, or staring out a bus window watching traffic move.\n\nWhen we stay locked onto a stubborn screen for hours, our working memory narrows. We keep testing variations of the same flawed assumption because stepping away feels like giving up. In reality, stepping away lets the brain zoom out and notice the quiet detail we overlooked.\n\nKeeping a small notebook or drafting short reflections after a long workday is one of the simplest habits a builder can adopt. Summarizing what broke, why it happened, and what fixed it turns fleeting frustrations into durable lessons you can revisit months later.",
+      "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "",
+      "createdAt": "2026-12-15T11:20:00.000Z",
+      "updatedAt": "2026-12-15T11:20:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Embedding Rich Media Without Slowing Down Your Reader",
+      "author": "Ananya Verma",
+      "category": "Tutorials",
+      "content": "Modern blog posts often mix prose with photography and short walkthrough videos. When used thoughtfully, a single diagram or thirty-second clip can clarify an idea faster than three paragraphs of explanation.\n\nThe secret is restraint and progressive loading. Images should scale cleanly inside their containers without shifting the layout, and video players should wait for the reader to press play rather than auto-playing with sound. Supporting both standard video streams and embedded links gives authors flexibility while keeping the reading experience calm and predictable.",
+      "imageUrl": "",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "createdAt": "2026-12-16T16:05:00.000Z",
+      "updatedAt": "2026-12-16T16:05:00.000Z"
+    }
+  ]
+}
